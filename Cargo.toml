@@ -1,0 +1,16 @@
+[package]
+name = "arbeitssklave_tokio"
+version = "0.1.0"
+authors = ["Alexey Voznyuk <me@swizard.info>"]
+description = "`tokio` adapter for `arbeitssklave` actors framework."
+license = "MIT"
+repository = "https://github.com/swizard0/arbeitssklave_tokio"
+edition = "2024"
+
+[dependencies]
+arbeitssklave = "^0.23"
+
+log = "^0.4"
+futures = "^0.3"
+
+tokio = { version = "^1", features = ["full"] }
